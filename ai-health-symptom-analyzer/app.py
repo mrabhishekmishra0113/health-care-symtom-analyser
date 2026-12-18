@@ -589,6 +589,10 @@ def analyze():
         return jsonify({"error": f"Enter no more than {MAX_SYMPTOMS} symptoms at a time."}), 400
 
     return jsonify(analyze_symptoms(symptoms, severity))
+@app.route("/.well-known/assetlinks.json")
+def assetlinks():
+    return app.send_static_file("assetlinks.json")
+
 
 
 @app.errorhandler(413)

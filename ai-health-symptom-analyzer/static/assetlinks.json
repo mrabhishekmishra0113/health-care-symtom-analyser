@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.health_care_symtom_analyser_ilzhdnzdl_abhishek_mishra3.twa",
+        "sha256_cert_fingerprints": ["AC:30:D5:92:92:5C:D7:75:E9:FD:24:69:CA:F1:7F:2A:C5:A7:2F:CA:59:62:53:1E:59:6E:A6:23:06:71:4F:49"]
+      }
+    }]
