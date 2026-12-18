@@ -1,5 +1,11 @@
 const CACHE_NAME = "health-ai-v1";
-const ASSETS = ["/", "/static/styles.css", "/static/manifest.json", "/static/icon.svg"];
+const ASSETS = [
+  "/",
+  "/static/styles.css",
+  "/static/manifest.json",
+  "/static/icon-192.png",
+  "/static/icon-512.png"
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
