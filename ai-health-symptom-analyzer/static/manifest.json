@@ -1,0 +1,18 @@
+{
+  "name": "AI Health Symptom Analyzer",
+  "short_name": "HealthAI",
+  "description": "Smart clinical symptom triage and health guidance assistant.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

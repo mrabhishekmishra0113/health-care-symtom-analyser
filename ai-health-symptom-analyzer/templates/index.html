@@ -19,6 +19,10 @@
       }
     </script>
     <link rel="stylesheet" href="../static/styles.css">
+      <link rel="manifest" href="/static/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/static/icon.svg" />
+  <meta name="theme-color" content="#0ea5e9" />
+
   </head>
 
   <body class="min-h-screen text-slate-100 antialiased">
@@ -477,5 +481,13 @@
         }
       });
     </script>
+      <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("/static/sw.js").catch(() => {});
+      });
+    }
+  </script>
+
   </body>
 </html>
