@@ -7,6 +7,11 @@
   },
   "routes": [
     {
+  "src": "/\\.well-known/assetlinks\\.json",
+  "dest": "/static/assetlinks.json"
+},
+
+    {
       "src": "/static/(.*)",
       "dest": "/static/$1"
     },
@@ -15,4 +20,5 @@
       "dest": "/api/index.py"
     }
   ]
+
 }
